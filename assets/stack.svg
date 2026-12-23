@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 52" width="840" height="52" role="img" aria-label="Stack: PHP, Laravel, TypeScript, Vue, Nuxt, React, Next.js, Node.js, MySQL, PostgreSQL, Redis, Docker, AWS, GitHub Actions, Go, Claude Code, MCP, Three.js">
+<title>Stack: PHP, Laravel, TypeScript, Vue, Nuxt, React, Next.js, Node.js, MySQL, PostgreSQL, Redis, Docker, AWS, GitHub Actions, Go, Claude Code, MCP, Three.js</title>
+<defs>
+<linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
+<clipPath id="sclip"><rect x="1" y="1" width="838" height="50" rx="13"/></clipPath>
+<linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></linearGradient>
+<linearGradient id="fr" x1="0" x2="1"><stop offset="0" stop-color="#111a2e" stop-opacity="0"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
+</defs>
+<style>
+@keyframes roll{0%{transform:translateX(0px)}100%{transform:translateX(-1711.5px)}}
+.roll{animation:roll 45.0s linear infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="51" rx="14" fill="url(#sbg)" stroke="#263244"/>
+<g clip-path="url(#sclip)">
+<g class="roll">
+<rect x="0.0" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="15.0" cy="26" r="3.2" fill="#777BB4"/>
+<text x="26.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">PHP</text>
+<rect x="70.5" y="12" width="90.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="85.5" cy="26" r="3.2" fill="#FF2D20"/>
+<text x="96.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="52.5" lengthAdjust="spacing">Laravel</text>
+<rect x="171.0" y="12" width="113.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="186.0" cy="26" r="3.2" fill="#3178C6"/>
+<text x="197.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="75.0" lengthAdjust="spacing">TypeScript</text>
+<rect x="294.0" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="309.0" cy="26" r="3.2" fill="#4FC08D"/>
+<text x="320.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">Vue</text>
+<rect x="364.5" y="12" width="68.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="379.5" cy="26" r="3.2" fill="#00DC82"/>
+<text x="390.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="30.0" lengthAdjust="spacing">Nuxt</text>
+<rect x="442.5" y="12" width="75.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="457.5" cy="26" r="3.2" fill="#61DAFB"/>
+<text x="468.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="37.5" lengthAdjust="spacing">React</text>
+<rect x="528.0" y="12" width="90.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="543.0" cy="26" r="3.2" fill="#ffffff"/>
+<text x="554.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="52.5" lengthAdjust="spacing">Next.js</text>
+<rect x="628.5" y="12" width="90.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="643.5" cy="26" r="3.2" fill="#339933"/>
+<text x="654.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="52.5" lengthAdjust="spacing">Node.js</text>
+<rect x="729.0" y="12" width="75.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="744.0" cy="26" r="3.2" fill="#4479A1"/>
+<text x="755.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="37.5" lengthAdjust="spacing">MySQL</text>
+<rect x="814.5" y="12" width="113.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="829.5" cy="26" r="3.2" fill="#5b8fc7"/>
+<text x="840.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="75.0" lengthAdjust="spacing">PostgreSQL</text>
+<rect x="937.5" y="12" width="75.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="952.5" cy="26" r="3.2" fill="#DC382D"/>
+<text x="963.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="37.5" lengthAdjust="spacing">Redis</text>
+<rect x="1023.0" y="12" width="83.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1038.0" cy="26" r="3.2" fill="#2496ED"/>
+<text x="1049.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="45.0" lengthAdjust="spacing">Docker</text>
+<rect x="1116.0" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1131.0" cy="26" r="3.2" fill="#FF9900"/>
+<text x="1142.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">AWS</text>
+<rect x="1186.5" y="12" width="143.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1201.5" cy="26" r="3.2" fill="#2088FF"/>
+<text x="1212.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="105.0" lengthAdjust="spacing">GitHub Actions</text>
+<rect x="1339.5" y="12" width="53.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1354.5" cy="26" r="3.2" fill="#00ADD8"/>
+<text x="1365.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="15.0" lengthAdjust="spacing">Go</text>
+<rect x="1402.5" y="12" width="120.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1417.5" cy="26" r="3.2" fill="#D97757"/>
+<text x="1428.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="82.5" lengthAdjust="spacing">Claude Code</text>
+<rect x="1533.0" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1548.0" cy="26" r="3.2" fill="#a78bfa"/>
+<text x="1559.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">MCP</text>
+<rect x="1603.5" y="12" width="98.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1618.5" cy="26" r="3.2" fill="#ffffff"/>
+<text x="1629.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="60.0" lengthAdjust="spacing">Three.js</text>
+<rect x="1711.5" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1726.5" cy="26" r="3.2" fill="#777BB4"/>
+<text x="1737.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">PHP</text>
+<rect x="1782.0" y="12" width="90.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1797.0" cy="26" r="3.2" fill="#FF2D20"/>
+<text x="1808.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="52.5" lengthAdjust="spacing">Laravel</text>
+<rect x="1882.5" y="12" width="113.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="1897.5" cy="26" r="3.2" fill="#3178C6"/>
+<text x="1908.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="75.0" lengthAdjust="spacing">TypeScript</text>
+<rect x="2005.5" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2020.5" cy="26" r="3.2" fill="#4FC08D"/>
+<text x="2031.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">Vue</text>
+<rect x="2076.0" y="12" width="68.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2091.0" cy="26" r="3.2" fill="#00DC82"/>
+<text x="2102.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="30.0" lengthAdjust="spacing">Nuxt</text>
+<rect x="2154.0" y="12" width="75.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2169.0" cy="26" r="3.2" fill="#61DAFB"/>
+<text x="2180.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="37.5" lengthAdjust="spacing">React</text>
+<rect x="2239.5" y="12" width="90.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2254.5" cy="26" r="3.2" fill="#ffffff"/>
+<text x="2265.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="52.5" lengthAdjust="spacing">Next.js</text>
+<rect x="2340.0" y="12" width="90.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2355.0" cy="26" r="3.2" fill="#339933"/>
+<text x="2366.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="52.5" lengthAdjust="spacing">Node.js</text>
+<rect x="2440.5" y="12" width="75.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2455.5" cy="26" r="3.2" fill="#4479A1"/>
+<text x="2466.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="37.5" lengthAdjust="spacing">MySQL</text>
+<rect x="2526.0" y="12" width="113.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2541.0" cy="26" r="3.2" fill="#5b8fc7"/>
+<text x="2552.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="75.0" lengthAdjust="spacing">PostgreSQL</text>
+<rect x="2649.0" y="12" width="75.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2664.0" cy="26" r="3.2" fill="#DC382D"/>
+<text x="2675.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="37.5" lengthAdjust="spacing">Redis</text>
+<rect x="2734.5" y="12" width="83.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2749.5" cy="26" r="3.2" fill="#2496ED"/>
+<text x="2760.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="45.0" lengthAdjust="spacing">Docker</text>
+<rect x="2827.5" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2842.5" cy="26" r="3.2" fill="#FF9900"/>
+<text x="2853.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">AWS</text>
+<rect x="2898.0" y="12" width="143.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="2913.0" cy="26" r="3.2" fill="#2088FF"/>
+<text x="2924.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="105.0" lengthAdjust="spacing">GitHub Actions</text>
+<rect x="3051.0" y="12" width="53.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="3066.0" cy="26" r="3.2" fill="#00ADD8"/>
+<text x="3077.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="15.0" lengthAdjust="spacing">Go</text>
+<rect x="3114.0" y="12" width="120.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="3129.0" cy="26" r="3.2" fill="#D97757"/>
+<text x="3140.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="82.5" lengthAdjust="spacing">Claude Code</text>
+<rect x="3244.5" y="12" width="60.5" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="3259.5" cy="26" r="3.2" fill="#a78bfa"/>
+<text x="3270.5" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="22.5" lengthAdjust="spacing">MCP</text>
+<rect x="3315.0" y="12" width="98.0" height="28" rx="14" fill="#0f172a" stroke="#263244"/>
+<circle cx="3330.0" cy="26" r="3.2" fill="#ffffff"/>
+<text x="3341.0" y="30.3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#c9d1d9" textLength="60.0" lengthAdjust="spacing">Three.js</text>
+</g>
+<rect x="1" y="1" width="70" height="50" fill="url(#fl)"/>
+<rect x="769" y="1" width="70" height="50" fill="url(#fr)"/>
+</g>
+</svg>
