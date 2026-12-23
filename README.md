@@ -12,11 +12,11 @@
 
 <img src="./assets/now.svg" width="100%" alt="Now running: xCloud hosting platform, a one-click software factory, a 3D story engine, a security and AI thesis, and a voice assistant idea." />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/factory.svg" width="100%" alt="The software factory: scout, researcher, writer, reviewer, QA, fixer, merger and messenger loops, plus an always-on update watcher and image health check." />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/oss.svg" width="100%" alt="29 pull requests merged upstream: 14 xCloud One-Click images, 8 Docker security bumps, 6 Laravel, 1 Uptime Kuma wiki." />
 
@@ -50,7 +50,7 @@
 
 <img src="./assets/stack.svg" width="100%" alt="Stack: PHP, Laravel, TypeScript, Vue, Nuxt, React, Next.js, Node.js, MySQL, PostgreSQL, Redis, Docker, AWS, GitHub Actions, Go, Claude Code, MCP, Three.js" />
 
-<br/><br/>
+<br/>
 
 <sub>Open to Laravel, full-stack and backend-heavy work with real scale · <a href="mailto:mahfuz0rahman00@gmail.com">mahfuz0rahman00@gmail.com</a></sub>
 
