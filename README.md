@@ -44,15 +44,20 @@ What is running right now:
 My favourite thing to work on: a software factory. An orchestrator on a Go runtime runs background worker loops, each one a small Claude-powered specialist, and together they turn "this open-source app looks useful" into a one-click deployable image.
 
 ```mermaid
-flowchart LR
-    A([scout]) --> B([researcher]) --> C([writer]) --> D([reviewer])
-    D --> E([QA]) --> F([fixer]) --> G([merger]) --> H([messenger])
-
+flowchart TB
+    subgraph build ["1 · build"]
+        direction LR
+        A([scout]) --> B([researcher]) --> C([writer]) --> D([reviewer])
+    end
+    subgraph ship ["2 · ship"]
+        direction LR
+        E([QA]) --> F([fixer]) --> G([merger]) --> H([messenger])
+    end
     subgraph loops ["always-on loops"]
         direction LR
-        I([update watcher])
-        J([image health check])
+        I([update watcher]) ~~~ J([image health check])
     end
+    build --> ship
 ```
 
 The rule of the floor: automate everything that can be automated, and keep the token bill small while doing it.
